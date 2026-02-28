@@ -88,16 +88,9 @@ For detailed documentation, refer to the `docs/` directory.
 ## Contributing
 Contributions are welcome! Please feel free to submit pull requests or open issues for bug reports and feature requests.
 
-## License
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## Contact
 For questions or inquiries, please contact Mithran-12-farm or open an issue in the repository.
 
 ## Acknowledgments
 - Special thanks to the open-source Verilog community
-- References to standard HDL design practices
-
----
-
-**Last Updated**: 2026-02-28 17:59:00
